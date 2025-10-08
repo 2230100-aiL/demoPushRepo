@@ -1,4 +1,4 @@
-package com.example.learningpush;
+package com.example.finalpracticeausec1_2024;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
